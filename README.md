@@ -55,7 +55,7 @@ I build **practical desktop software and AI-powered developer tools** — focuse
 ## GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=evachxji&amp;theme=github-dark-blue&amp;hide_border=true" alt="Chen Ye's GitHub contribution streak"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=evachxji&amp;theme=github_dark" alt="Chen Ye's GitHub stats"/>
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=evachxji&amp;theme=github_dark" alt="Chen Ye's most used languages"/>
 </p>
 
